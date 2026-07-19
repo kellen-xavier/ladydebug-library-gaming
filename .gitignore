@@ -1,0 +1,5 @@
+# Ignore the EmuDeck folder
+EmuDeck/
+
+# Ignore the ROMs folder
+ROMS_FINAL/
