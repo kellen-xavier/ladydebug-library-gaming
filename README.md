@@ -4,6 +4,7 @@ Baixe todos os games e organize sua biblioteca pessoal. Baixou os jogos e agora 
 
 ## Estrutura
 
+```txt
 Emulators/                          ← raiz (dg_external_games_root)
 ├── EmuDeck/
 │   ├── Emulation/
@@ -18,8 +19,9 @@ Emulators/                          ← raiz (dg_external_games_root)
 │       ├── xbox/  xbox360/
 │       ├── ps3-DLC/                ← .pkg de DLC/patch (RPCS3)
 │       ├── switch_updates/         ← updates/DLC de Switch
-│       └── switch_cheats/          ← cheats formato Atmosphere
+│       └── switch_cheats/          `← cheats formato Atmosphere
 └── ROMS_FINAL/                     ← opcional (conjunto curado)
+```
 
 ## Organização
 
